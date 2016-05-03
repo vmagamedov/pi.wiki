@@ -1,4 +1,17 @@
-**pi** is a command-line tool, which will hopefully replace a `Makefile`
+**pi** is a command-line tool, which will hopefully replace `Makefile`
 in your project, improve your development environment by using
 containerization and improve your development experience by providing nice
 command-line interface for your projects.
+
+Example:
+
+.. code-block:: yaml
+
+  commands:
+    app.run:
+      image: app.env
+      args:
+        - config: type=file default=development.ini
+      options:
+        - restart: type=flag default=false
+      shell: python manage.py {{options}} {{args}}
