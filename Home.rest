@@ -1,0 +1,4 @@
+**pi** is a command-line tool, which will hopefully replace a `Makefile`
+in your project, improve your development environment by using
+containerization and improve your development experience by providing nice
+command-line interface for your projects.
